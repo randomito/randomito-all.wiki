@@ -276,7 +276,7 @@ so if developer is in need for more advanced operations the casting should occur
 
 ## mockito integration
 
-Since library is fully written using Java  Reflection API, the test integration process is seamless.
+Since library is written using only Java  Reflection API, the test integration process is seamless.
 no custom junit runners, no byte manipulation is being used on the way.
 
 Exemplary mockito use-case:
